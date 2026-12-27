@@ -1,9 +1,9 @@
 
 # Monica Gloria Tella Djouma
 
-### Informatics · Software Development · IT Systems & Security
+### Informatic · Software Development · IT Systems & Security
 
-I am an Informatics student at Hochschule Niederrhein with practical experience in IT support, systems maintenance, and software development.
+I am an Informatic student at Hochschule Niederrhein with practical experience in IT support, systems maintenance, and software development.
 
 My background combines professional IT experience with hands-on university projects and independent development.
 
